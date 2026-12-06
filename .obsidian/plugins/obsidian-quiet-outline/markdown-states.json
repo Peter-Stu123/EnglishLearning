@@ -1072,7 +1072,7 @@
     "scroll": 25.722868956209766
   },
   "english-reading/2007阅读/2007-passage3-middle-class-family-risk-精读笔记.md": {
-    "scroll": 470.6931242766204,
+    "scroll": 468.0226155284749,
     "expandedKeys": [
       "item-2-5",
       "item-1-0"
@@ -1085,7 +1085,11 @@
     ]
   },
   "english-reading/2007阅读/2007-passage2-intelligence-精读笔记.md": {
-    "expandedKeys": []
+    "expandedKeys": [
+      "item-2-5",
+      "item-1-0"
+    ],
+    "scroll": 418.1333333333333
   },
   "english-reading/2007阅读/2007-passage1-deliberate-practice-精读笔记.md": {
     "expandedKeys": []
