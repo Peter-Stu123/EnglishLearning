@@ -69,12 +69,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "english-reading/2007阅读/2007-passage4-data-security-精读笔记.md",
+                "file": "english-reading/prompts/fork-subagent.md",
                 "mode": "preview",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "2007-passage4-data-security-精读笔记"
+              "title": "fork-subagent"
             }
           }
         ],
@@ -141,8 +141,7 @@
               "title": "查词面板"
             }
           }
-        ],
-        "currentTab": 3
+        ]
       }
     ],
     "direction": "horizontal",
@@ -207,7 +206,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "english-reading/2007阅读/2007-passage4-data-security-精读笔记.md",
+                "file": "english-reading/prompts/fork-subagent.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -217,7 +216,7 @@
                 "unlinkedCollapsed": true
               },
               "icon": "links-coming-in",
-              "title": "2007-passage4-data-security-精读笔记 的反向链接列表"
+              "title": "fork-subagent 的反向链接列表"
             }
           }
         ],
@@ -253,6 +252,7 @@
   },
   "active": "8c535cc207f5524c",
   "lastOpenFiles": [
+    "english-reading/2007阅读/2007-passage4-data-security-精读笔记.md",
     "english-reading/2007阅读/2007-passage2-intelligence-精读笔记.md",
     "english-reading/2007阅读/2007-passage3-middle-class-family-risk-精读笔记.md",
     "english-reading/intermediate/2007-passage3-middle-class-family-risk/grammar-notes.md",
@@ -288,7 +288,6 @@
     "english-reading/作文/素材/2026-11-28-大作文-柱状图-urban-rural-population-批改-题图.png",
     "english-reading/workspace/workflow-runs/reading-note-batch-2026-11-28-2014-reading.workflow.md",
     "english-reading/workspace/workflow-runs/reading-note-2024-passage4-health-apps.workflow.md",
-    "english-reading/workspace/workflow-runs/reading-note-batch-2026-11-27-2014-reading.workflow.md",
     "english-reading/workspace/tmp/merge_p9_p2.py",
     "english-reading/workspace/tmp/assemble_p2.py",
     "english-reading/docs/superpowers/specs",
