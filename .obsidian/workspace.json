@@ -141,8 +141,7 @@
               "title": "查词面板"
             }
           }
-        ],
-        "currentTab": 3
+        ]
       }
     ],
     "direction": "horizontal",
@@ -251,7 +250,7 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "8c535cc207f5524c",
+  "active": "cde4d52ad782da4b",
   "lastOpenFiles": [
     "english-reading/2007阅读/2007-passage3-middle-class-family-risk-精读笔记.md",
     "english-reading/intermediate/2007-passage3-middle-class-family-risk/grammar-notes.md",
