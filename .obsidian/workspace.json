@@ -69,12 +69,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "english-reading/单词辨析.md",
+                "file": "english-reading/2008阅读/2008-passage1-women-stress-精读笔记.md",
                 "mode": "preview",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "单词辨析"
+              "title": "2008-passage1-women-stress-精读笔记"
             }
           }
         ],
@@ -250,8 +250,10 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "8008d49e9e37413b",
+  "active": "8c535cc207f5524c",
   "lastOpenFiles": [
+    "english-reading/2008阅读/2008-passage2-scientific-publishing-精读笔记.md",
+    "english-reading/单词辨析.md",
     "201-english-main/201-english-main/svg-inkscape/picture-03_svg-tex.pdf_tex",
     "201-english-main/201-english-main/svg-inkscape/picture-03_svg-tex.pdf",
     "201-english-main/201-english-main/svg-inkscape/picture-02_svg-tex.pdf_tex",
@@ -272,7 +274,6 @@
     "201-english-main/201-english-main/picture/backup/2015.png",
     "201-english-main/201-english-main/picture/backup",
     "201-english-main/201-english-main/picture",
-    "201-english-main/201-english-main/1/说明.tex",
     "201-english-main/201-english-main/README.md",
     "english-reading/固定搭配与词组笔记.md",
     "english-reading/完形错因清单.md",
@@ -293,7 +294,6 @@
     "english-reading/intermediate/2007-passage3-middle-class-family-risk/grammar-notes.md",
     "english-reading/intermediate/2007-passage3-middle-class-family-risk/formatted-article.md",
     "english-reading/2007阅读/2007-passage1-deliberate-practice-精读笔记.md",
-    "english-reading/单词辨析.md",
     "english-reading/使用说明.md",
     "english-reading/intermediate/2007-passage3-middle-class-family-risk/translation.md",
     "英语词义分类数据库（大学版）/41安危存亡/03破坏 修理.md",
