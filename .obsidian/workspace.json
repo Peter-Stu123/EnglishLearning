@@ -55,12 +55,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "english-reading/2010阅读/2010-passage2-communication-精读笔记.md",
+                "file": "自行整理/01同义替换.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "2010-passage2-communication-精读笔记"
+              "title": "01同义替换"
             }
           }
         ],
@@ -116,7 +116,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "",
+                "query": "path:\"自行整理/\" barely",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": true,
@@ -147,7 +147,8 @@
               "title": "查词面板"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "horizontal",
@@ -256,8 +257,9 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "cde4d52ad782da4b",
+  "active": "256232dff04d9253",
   "lastOpenFiles": [
+    "english-reading/2010阅读/2010-passage2-communication-精读笔记.md",
     "english-reading/语法总结笔记.md",
     "english-reading/固定搭配与词组笔记.md",
     "english-reading/intermediate/2022-passage1-climate-friendly-eggs/固定搭配与词组笔记.md",
@@ -302,7 +304,6 @@
     "english-reading/作文/作文索引.md",
     "english-reading/作文/作文错因清单.md",
     "english-reading/作文/2026-11-10-大作文-饼图-restaurant-choice-factors-批改.md",
-    "english-reading/docs/superpowers/plans/2026-07-24-vault-user-guide.md",
-    "english-reading/prompts/fork-subagent.md"
+    "english-reading/docs/superpowers/plans/2026-07-24-vault-user-guide.md"
   ]
 }
