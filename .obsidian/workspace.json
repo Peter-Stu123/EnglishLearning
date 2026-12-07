@@ -147,7 +147,8 @@
               "title": "查词面板"
             }
           }
-        ]
+        ],
+        "currentTab": 3
       }
     ],
     "direction": "horizontal",
