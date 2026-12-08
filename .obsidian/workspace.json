@@ -116,7 +116,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "path:\"自行整理/\" barely",
+                "query": "path:\"自行整理/\" inher",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": true,
@@ -148,7 +148,7 @@
             }
           }
         ],
-        "currentTab": 3
+        "currentTab": 1
       }
     ],
     "direction": "horizontal",
@@ -257,20 +257,20 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "8008d49e9e37413b",
+  "active": "256232dff04d9253",
   "lastOpenFiles": [
+    "自行整理/02形近词.md",
+    "自行整理/01同义替换.md",
     "english-reading/2008阅读/2008-passage4-topic-精读笔记.md",
     "english-reading/2008阅读/2008-passage3-human-height-精读笔记.md",
     "english-reading/2008阅读/2008-passage2-scientific-publishing-精读笔记.md",
     "english-reading/2008阅读/2008-passage1-women-stress-精读笔记.md",
-    "自行整理/01同义替换.md",
     "english-reading/2010阅读/2010-passage2-communication-精读笔记.md",
     "english-reading/语法总结笔记.md",
     "english-reading/固定搭配与词组笔记.md",
     "english-reading/intermediate/2022-passage1-climate-friendly-eggs/固定搭配与词组笔记.md",
     "英语词义分类数据库（大学版）/01基础领域/02经济/57支付 付款.md",
     "英语词义分类数据库（大学版）/08沟通交流/03内容形式/17避开话题 转移话题 支吾结巴 轻描淡写.md",
-    "自行整理/02形近词.md",
     "自行整理/03连接词.md",
     "自行整理/04熟词生义.md",
     "自行整理/06 生词汇总.md",
