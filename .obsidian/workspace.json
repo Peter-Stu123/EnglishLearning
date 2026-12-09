@@ -27,12 +27,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "自行整理/02形近词.md",
-                "mode": "preview",
+                "file": "作文/未命名.md",
+                "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "02形近词"
+              "title": "未命名"
             }
           },
           {
@@ -127,8 +127,7 @@
               "title": "查词面板"
             }
           }
-        ],
-        "currentTab": 3
+        ]
       }
     ],
     "direction": "horizontal",
@@ -239,6 +238,9 @@
   },
   "active": "8c535cc207f5524c",
   "lastOpenFiles": [
+    "自行整理/02形近词.md",
+    "作文/未命名.md",
+    "作文",
     "english-reading/2016阅读/2016-passage1-coding-classes-精读笔记.md",
     "english-reading/2015阅读/2015-passage1-stress-at-home-精读笔记.md",
     "english-reading/2016阅读/2016-passage3-deep-reading-精读笔记.md",
@@ -263,8 +265,6 @@
     "english-reading/2014阅读/2014-passage2-self-enhancement-精读笔记.md",
     "english-reading/intermediate/2014-passage2-self-enhancement/formatted-article.md",
     "english-reading/intermediate/2014-passage1-happy-money/translation.md",
-    "english-reading/2021阅读/2021-passage1-reskilling-精读笔记.md",
-    "english-reading/2008阅读/2008-passage4-topic-精读笔记.md",
     "201-english-main/201-english-main/svg-inkscape/picture-03_svg-tex.pdf_tex",
     "201-english-main/201-english-main/svg-inkscape/picture-03_svg-tex.pdf",
     "201-english-main/201-english-main/svg-inkscape/picture-02_svg-tex.pdf_tex",
@@ -283,7 +283,6 @@
     "201-english-main/201-english-main/picture/backup/2017.png",
     "201-english-main/201-english-main/picture/backup/2016.png",
     "201-english-main/201-english-main/picture/backup/2015.png",
-    "201-english-main/201-english-main/picture/backup",
-    "201-english-main/201-english-main/picture"
+    "201-english-main/201-english-main/picture/backup"
   ]
 }
