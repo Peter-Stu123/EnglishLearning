@@ -127,7 +127,8 @@
               "title": "查词面板"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "horizontal",
@@ -236,7 +237,7 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "8c535cc207f5524c",
+  "active": "256232dff04d9253",
   "lastOpenFiles": [
     "english-reading/2008阅读/2008-passage1-women-stress-精读笔记.md",
     "english-reading/intermediate/2014-passage1-happy-money/formatted-article.md",
