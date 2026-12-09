@@ -22,6 +22,20 @@
             }
           },
           {
+            "id": "8c535cc207f5524c",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "english-reading/2014阅读/2014-passage1-happy-money-精读笔记.md",
+                "mode": "preview",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "2014-passage1-happy-money-精读笔记"
+            }
+          },
+          {
             "id": "d0105d2334132548",
             "type": "leaf",
             "state": {
@@ -48,43 +62,9 @@
               "icon": "lucide-file",
               "title": "00呈现隐藏组目录（复习）"
             }
-          },
-          {
-            "id": "0e8b954adf72f350",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "english-reading/单词辨析.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "单词辨析"
-            }
           }
         ],
-        "currentTab": 3
-      },
-      {
-        "id": "f40c9feea99d4f40",
-        "type": "tabs",
-        "children": [
-          {
-            "id": "8c535cc207f5524c",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "english-reading/2008阅读/2008-passage4-topic-精读笔记.md",
-                "mode": "preview",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "2008-passage4-topic-精读笔记"
-            }
-          }
-        ]
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -147,8 +127,7 @@
               "title": "查词面板"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "horizontal",
@@ -257,17 +236,19 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "8008d49e9e37413b",
+  "active": "8c535cc207f5524c",
   "lastOpenFiles": [
+    "english-reading/2008阅读/2008-passage4-topic-精读笔记.md",
+    "英语词义分类数据库（大学版）/42呈现隐藏/00呈现隐藏组目录（复习）.md",
+    "自行整理/02形近词.md",
+    "自行整理/01同义替换.md",
+    "自行整理/03连接词.md",
+    "english-reading/单词辨析.md",
     "english-reading/固定搭配与词组笔记.md",
     "英语词义分类数据库（大学版）/39主客宾仆/04陪伴 跟随.md",
     "英语词义分类数据库（大学版）/43因果关系/05所以 结果.md",
     "英语词义分类数据库（大学版）/44取予得失/05传递 传播.md",
-    "english-reading/单词辨析.md",
     "英语词义分类数据库（大学版）/50达成意志/01储存 留下.md",
-    "自行整理/01同义替换.md",
-    "自行整理/02形近词.md",
-    "english-reading/2008阅读/2008-passage4-topic-精读笔记.md",
     "english-reading/2008阅读/2008-passage3-human-height-精读笔记.md",
     "english-reading/2008阅读/2008-passage2-scientific-publishing-精读笔记.md",
     "english-reading/2008阅读/2008-passage1-women-stress-精读笔记.md",
@@ -276,7 +257,6 @@
     "english-reading/intermediate/2022-passage1-climate-friendly-eggs/固定搭配与词组笔记.md",
     "英语词义分类数据库（大学版）/01基础领域/02经济/57支付 付款.md",
     "英语词义分类数据库（大学版）/08沟通交流/03内容形式/17避开话题 转移话题 支吾结巴 轻描淡写.md",
-    "自行整理/03连接词.md",
     "自行整理/04熟词生义.md",
     "自行整理/06 生词汇总.md",
     "自行整理/05 情景词.md",
@@ -303,7 +283,6 @@
     "201-english-main/201-english-main/picture",
     "201-english-main/201-english-main/README.md",
     "english-reading/完形错因清单.md",
-    "english-reading/AGENTS.md",
-    "english-reading/CLAUDE.md"
+    "english-reading/AGENTS.md"
   ]
 }
