@@ -96,7 +96,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "enrage",
+                "query": "",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": true,
@@ -236,7 +236,7 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "8c535cc207f5524c",
+  "active": "cde4d52ad782da4b",
   "lastOpenFiles": [
     "english-reading/2015阅读/2015-passage1-stress-at-home-精读笔记.md",
     "english-reading/2016阅读/2016-passage3-deep-reading-精读笔记.md",
